@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f3f1b91a83f99241d76f7927e50885b5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f3f1b91a83f99241d76f7927e50885b5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f3f1b91a83f99241d76f7927e50885b5 = L.map(
+                "map_f3f1b91a83f99241d76f7927e50885b5",
+                {
+                    center: [35.72, 51.4],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c16c4876db7c58c5d84eb654faaa9ad5 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c16c4876db7c58c5d84eb654faaa9ad5.addTo(map_f3f1b91a83f99241d76f7927e50885b5);
+        
+    
+            var marker_73a23338602f7d1f1c7fabb3c7c57332 = L.marker(
+                [35.7575, 51.4103],
+                {
+}
+            ).addTo(map_f3f1b91a83f99241d76f7927e50885b5);
+        
+    
+            var icon_c488c0e84bae42793bca1510eaa2b0ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aace98452d3bca722a1a68d06fe351dd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8e9a9612688568b08cea96093fe83e52 = $(`<div id="html_8e9a9612688568b08cea96093fe83e52" style="width: 100.0%; height: 100.0%;">     <div style="width:260px; font-family:tahoma; font-size:13px;">         <h4 style="margin-bottom:5px; color:#2c3e50;">تابلو ۱ - میدان ونک</h4>         <table style="width:100%; border-collapse:collapse;">             <tr><td style="padding:4px;"><b>نوع سازه:</b></td><td>بیلبورد</td></tr>             <tr><td style="padding:4px;"><b>اندازه:</b></td><td>10x5 متر</td></tr>             <tr><td style="padding:4px;"><b>تعداد وجه:</b></td><td>دو وجهی</td></tr>             <tr><td style="padding:4px;"><b>ابعاد:</b></td><td>50 متر مربع</td></tr>         </table>         <div style="text-align:center; margin-top:8px;">             <img src="C:/Users/SRC/Desktop/aks-paper1.jpg" width="220px"                   style="border:1px solid #ccc; border-radius:6px;">         </div>     </div>     </div>`)[0];
+                popup_aace98452d3bca722a1a68d06fe351dd.setContent(html_8e9a9612688568b08cea96093fe83e52);
+            
+        
+
+        marker_73a23338602f7d1f1c7fabb3c7c57332.bindPopup(popup_aace98452d3bca722a1a68d06fe351dd)
+        ;
+
+        
+    
+    
+            marker_73a23338602f7d1f1c7fabb3c7c57332.bindTooltip(
+                `<div>
+                     تابلو ۱ - میدان ونک
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_73a23338602f7d1f1c7fabb3c7c57332.setIcon(icon_c488c0e84bae42793bca1510eaa2b0ff);
+            
+    
+            var marker_700c385918c10754a17b5f4fb227344c = L.marker(
+                [35.7006, 51.3929],
+                {
+}
+            ).addTo(map_f3f1b91a83f99241d76f7927e50885b5);
+        
+    
+            var icon_28226f2092e6cfebd0cee3dd38b99ae0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0ec1bb5676888c83164922054c865da2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d12f9cad39aa8f5525fb96d33631ff0a = $(`<div id="html_d12f9cad39aa8f5525fb96d33631ff0a" style="width: 100.0%; height: 100.0%;">     <div style="width:260px; font-family:tahoma; font-size:13px;">         <h4 style="margin-bottom:5px; color:#2c3e50;">تابلو ۲ - خیابان ولیعصر</h4>         <table style="width:100%; border-collapse:collapse;">             <tr><td style="padding:4px;"><b>نوع سازه:</b></td><td>سازه عرشه پل</td></tr>             <tr><td style="padding:4px;"><b>اندازه:</b></td><td>12x4 متر</td></tr>             <tr><td style="padding:4px;"><b>تعداد وجه:</b></td><td>تک وجهی</td></tr>             <tr><td style="padding:4px;"><b>ابعاد:</b></td><td>48 متر مربع</td></tr>         </table>         <div style="text-align:center; margin-top:8px;">             <img src="images/b2.jpg" width="220px"                   style="border:1px solid #ccc; border-radius:6px;">         </div>     </div>     </div>`)[0];
+                popup_0ec1bb5676888c83164922054c865da2.setContent(html_d12f9cad39aa8f5525fb96d33631ff0a);
+            
+        
+
+        marker_700c385918c10754a17b5f4fb227344c.bindPopup(popup_0ec1bb5676888c83164922054c865da2)
+        ;
+
+        
+    
+    
+            marker_700c385918c10754a17b5f4fb227344c.bindTooltip(
+                `<div>
+                     تابلو ۲ - خیابان ولیعصر
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_700c385918c10754a17b5f4fb227344c.setIcon(icon_28226f2092e6cfebd0cee3dd38b99ae0);
+            
+</script>
+</html>
